@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Purnima ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    color:white;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    font-size:1.2rem;
+    cursor:pointer;
+    margin:10px;
+}
+
+.yes{
+    background:white;
+    color:#ff4081;
+}
+
+.no{
+    background:#222;
+    color:white;
+    position:absolute;
+}
+
+.heart{
+    font-size:60px;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    50%{
+        transform:scale(1.2);
+    }
+}
+
+#message{
+    margin-top:30px;
+    font-size:2rem;
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="heart">❤️</div>
+
+<h1>Dear Purnima</h1>
+
+<p>
+From the moment we started talking,<br>
+you became special to me.
+</p>
+
+<h2>Will You Be Mine? 💖</h2>
+
+<br>
+
+<button class="btn yes" onclick="yesClicked()">
+YES ❤️
+</button>
+
+<button class="btn no" id="noBtn">
+NO 😭
+</button>
+
+<div id="message">
+💞 Yaaay! You Made My Day Purnima 💞
+</div>
+
+</div>
+
+<script>
+
+const noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+let x=Math.random()*(window.innerWidth-150);
+let y=Math.random()*(window.innerHeight-100);
+
+noBtn.style.left=x+"px";
+noBtn.style.top=y+"px";
+
+});
+
+function yesClicked(){
+
+document.getElementById("message").style.display="block";
+
+document.body.innerHTML=`
+<div style="
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:#ff5f95;
+color:white;
+font-family:Arial;
+">
+<h1 style="font-size:60px;">❤️ I Love You Purnima ❤️</h1>
+<h2>Thank You For Saying YES 💍</h2>
+</div>
+`;
+
+}
+</script>
+
+</body>
+</html>
